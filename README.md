@@ -31,13 +31,22 @@ months side by side, one row per day, text typed straight into the days.
 
 ### With HACS (recommended)
 
-1. In HACS, open the menu **⋮** → **Custom repositories**.
-2. Repository: `https://github.com/a000a999a/ha-year-planner`, type: **Dashboard** → **Add**.
-3. Search for **Year Planner Card** → **Download**.
-4. Reload the browser page (Ctrl+Shift+R).
+1. Open **HACS** in the sidebar, then the menu **⋮** (top right) → **Custom repositories**.
+2. Repository: `https://github.com/a000a999a/ha-year-planner`, type: **Dashboard** →
+   **Add**, then close the dialog.
+3. Search for **Year Planner Card** and open it.
+4. Click **Install** (older HACS versions: **Download**). HACS warns that community
+   cards are not reviewed by the Home Assistant project; confirm with **Install**.
+5. Reload the browser page (Ctrl+Shift+R).
 
-HACS adds the dashboard resource for you and offers future updates under
-**Settings → Updates**.
+HACS adds the dashboard resource for you (under **Settings → Dashboards → ⋮ →
+Resources** it appears as `/local/community/ha-year-planner/year-planner-card.js?v=…`)
+and offers future updates under **Settings → Updates**.
+
+**Switching from a manual install:** after installing with HACS, open the resources list
+and delete your old entry for the card (e.g. `/local/year-planner-card/…`), keeping the
+`/local/community/…` one. Then reload the page. Your entries, settings and card
+configuration stay as they are.
 
 ### Manual
 
