@@ -1,7 +1,10 @@
 name: Validate
 
 on:
+  # Not on tags: a new release tag is pushed before the Release workflow has
+  # attached the card file, so the check would always fail there.
   push:
+    branches: [main]
   pull_request:
   schedule:
     - cron: "0 3 * * *"
