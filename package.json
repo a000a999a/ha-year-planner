@@ -1,0 +1,27 @@
+{
+  "name": "ha-year-planner",
+  "version": "0.6.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Year planner card for Home Assistant: months side by side, typed entries in a Local Calendar, public-holiday overlay.",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/year-planner-card.js --bundle --minify --format=esm --target=es2020 --outfile=dist/year-planner-card.js",
+    "check": "node scripts/check-holidays.mjs",
+    "test": "node scripts/ui-test.mjs test-output",
+    "test:setup": "node scripts/ui-test-setup.mjs test-output",
+    "test:layout": "node scripts/ui-test-layout.mjs test-output",
+    "test:appointments": "node scripts/ui-test-appointments.mjs test-output",
+    "test:editor": "node scripts/ui-test-editor.mjs",
+    "notices": "node scripts/notices.mjs",
+    "screenshots": "node scripts/docs-screenshots.mjs"
+  },
+  "dependencies": {
+    "date-holidays": "4.0.1",
+    "lit": "3.3.3"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.66.1"
+  }
+}
